@@ -1,0 +1,10 @@
+q1	Yesterday All my	song1
+q2	Hey Jude, don't	song2
+q3	Is this the	song3
+q4	There's a lady	song4
+q5	She's got a	song5
+q6	On a dark	song6
+q7	Load up on	song7
+q8	Today is gonna	song8
+q9	I can't get	song9
+q10	Hello, it's me	song10

@@ -1,0 +1,15 @@
+q1	yesterday troubles	song1,song16
+q2	sad song better	song2,song3
+q3	words wisdom	song3,song12
+q4	no heaven sky	song4,song15
+q5	hotel lovely place	song7,song5
+q6	cannot satisfaction try	song6
+q7	bluest eyes child	song8,song2
+q8	load guns friends	song10,song6
+q9	real life fantasy	song9,song1
+q10	holy roller right now	song5,song7
+q11	little darling sun	song11,song1
+q12	blackbird wings fly	song13
+q13	shake polaroid picture	song14
+q14	crazy love	song12,song19
+q15	september ends wake	song20

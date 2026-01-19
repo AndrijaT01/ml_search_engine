@@ -1,0 +1,10 @@
+doc1	Machine learning is a field of artificial intelligence that focuses on learning from data.
+doc2	Python is a popular programming language widely used in data science and backend development.
+doc3	Search engines retrieve relevant documents based on user queries and ranking algorithms.
+doc4	Information retrieval involves indexing, querying, and ranking text documents.
+doc5	Cosine similarity is commonly used to measure similarity between text vectors.
+doc6	Backend systems often handle APIs, databases, and infrastructure scalability.
+doc7	TF-IDF is a statistical method used to evaluate how important a word is in a document.
+doc8	Internships in machine learning require strong foundations in algorithms and Python.
+doc9	Search backend infrastructure must be efficient, reliable, and scalable.
+doc10	Text vectorization converts natural language into numerical representations.

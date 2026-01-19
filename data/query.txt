@@ -1,0 +1,3 @@
+q1	machine learning python	doc1,doc8
+q2	backend infrastructure scalability	doc6,doc9
+q3	search engines ranking	doc3
